@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de Propietario</title>
+    <link rel="stylesheet" href="estilo-de-la-pagina.css">
+</head>
+<body>
+    <header>
+        <div class="logo-nav">
+        <a href="#" class="logo" aria-label="Logo de la plataforma">Mi Propiedad</a>
+        <nav>
+            <ul>
+            <li><a href="#registro">Registro</a></li>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="registro">
+        <header>
+            <h1>Registro de Propetario</h1>
+            <p>Complete el formulario para registrar su propiedad y recibir acceso a nuestra plataforma.</p>
+        </header>
+
+        <article>
+            <h2>Datos del propietario</h2>
+            <form action="#" method="post" autocomplete="on">
+            <div>
+                <label for="rut">RUT</label>
+                <input type="text" id="rut" name="rut" placeholder="12.345.678-9" required />
+            </div>
+
+            <div>
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Juan Pérez" required />
+            </div>
+
+            <div>
+                <label for="nacimiento">Fecha de nacimiento</label>
+                <input type="date" id="nacimiento" name="nacimiento" required />
+            </div>
+
+            <div>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required />
+            </div>
+
+            <div>
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" name="contrasena" required />
+            </div>
+
+            <div>
+                <label for="genero">Género</label>
+                <select id="genero" name="genero" required>
+                <option value="">Seleccione...</option>
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+                <option value="otro">Otro</option>
+                <option value="prefiero-no-decir">Prefiero no decir</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="telefono">Teléfono móvil</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+56 9 1234 5678" required />
+            </div>
+
+            <div>
+                <label for="propiedad">Número de propiedad</label>
+                <input type="text" id="propiedad" name="propiedad" placeholder="12345" required />
+            </div>
+
+            <div>
+                <button type="submit">Enviar registro</button>
+            </div>
+            </form>
+        </article>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <h2>Contacto</h2>
+        <p>Correo: contacto@mi-propiedad.cl</p>
+        <p>Teléfono: +56 9 8765 4321</p>
+        <p>Dirección: Avenida Principal 123, Santiago, Chile</p>
+        <p>Fecha: 16 de abril de 2026</p>
+    </footer>
+</body>
+</html>
